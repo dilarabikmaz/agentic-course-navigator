@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "optimizer": {
+      "command": "npx",
+      "args": ["tsx", "optimizer-mcp.ts"],
+      "cwd": "/Users/dilarabikmaz/Desktop/course-navigator/optimizer-mcp",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "name": "coursetable",
+    "version": "0.1.0",
+    "description": "CourseTable MCP server that returns normalized course data",
+    "tools": [
+      {
+        "name": "search_courses",
+        "description": "Search CourseTable for a season and optional filters; returns normalized courses.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "season": { "type": "string", "description": "Semester code, e.g., 202503" },
+            "deptPrefix": { "type": "string", "description": "SQL ilike pattern, e.g., CPSC% (optional)" },
+            "titleLike": { "type": "string", "description": "SQL ilike pattern, e.g., %systems% (optional)" },
+            "limit": { "type": "integer", "minimum": 1, "maximum": 500 },
+            "offset": { "type": "integer", "minimum": 0 }
+          },
+          "required": ["season"]
+        }
+      }
+    ]
+  }
+  

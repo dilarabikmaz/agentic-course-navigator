@@ -1,0 +1,56 @@
+{
+    "solverTimeLimitSec": 3,
+    "maxSchedules": 5,
+    "courses": [
+      {
+        "title": "Data Structures",
+        "season": "202501",
+        "credits": 1.0,
+        "meetings": [{ "days": ["M", "W"], "startMinutes": 540, "endMinutes": 615 }],
+        "listings": [{ "crn": 10101, "code": "CPSC 223", "section": "01" }]
+      },
+      {
+        "title": "Algorithms",
+        "season": "202501",
+        "credits": 1.0,
+        "meetings": [{ "days": ["T", "Th"], "startMinutes": 660, "endMinutes": 735 }],
+        "listings": [{ "crn": 10102, "code": "CPSC 365", "section": "01" }]
+      },
+      {
+        "title": "Software Engineering",
+        "season": "202501",
+        "credits": 1.0,
+        "meetings": [{ "days": ["M", "W"], "startMinutes": 660, "endMinutes": 735 }],
+        "listings": [{ "crn": 10103, "code": "CPSC 324", "section": "01" }]
+      },
+      {
+        "title": "Microeconomics",
+        "season": "202501",
+        "credits": 1.0,
+        "meetings": [{ "days": ["T", "Th"], "startMinutes": 780, "endMinutes": 855 }],
+        "listings": [{ "crn": 20201, "code": "ECON 110", "section": "01" }]
+      },
+      {
+        "title": "Linear Algebra",
+        "season": "202501",
+        "credits": 1.0,
+        "meetings": [{ "days": ["M", "W"], "startMinutes": 780, "endMinutes": 855 }],
+        "listings": [{ "crn": 30301, "code": "MATH 225", "section": "01" }]
+      }
+    ],
+    "hard": {
+      "min_credits": 4,
+      "max_credits": 5,
+      "blocked": [],
+      "department_constraints": [
+        {
+          "departments": ["CPSC"],
+          "min_courses": 2
+        },
+        {
+          "departments": ["ECON"],
+          "max_courses": 1
+        }
+      ]
+    }
+  }
